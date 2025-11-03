@@ -1,0 +1,21 @@
+/* make mega menu wider and nicer */
+.mega-dropdown {
+  min-width: 520px;
+  max-width: 760px;
+}
+
+/* small styling for badge alignment */
+.navbar .badge {
+  font-size: 0.65rem;
+  padding: 0.35rem 0.45rem;
+}
+
+/* optional: subtle hover for links inside mega menu */
+.mega-dropdown .dropdown-item {
+  padding: .25rem 0;
+}
+
+/* make navbar slightly taller on large screens */
+@media (min-width: 992px) {
+  .navbar { padding: .6rem 1rem; }
+}
